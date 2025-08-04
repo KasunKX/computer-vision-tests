@@ -1,0 +1,6 @@
+{
+    "command_key" : "key_name",
+    "command_value" : "value_name",
+    "msgType" : "rpc_api_req",
+    "deviceName" : "asdsfw"
+}
